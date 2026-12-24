@@ -61,7 +61,7 @@ delta=0.8;
 
 k=1;
 
-for i=1:100
+for i=1:s
     i
     tic
     %accept
