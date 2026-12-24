@@ -35,7 +35,7 @@ group = data(:,2);
 n = length(data(:,1));
 x = [ones(n,1),data(:,3:end)]; %matrix of predictors
 
-nrComponent = 2; %number of components
+nrComponent = 20; %number of components
 
 adapt_tau_1=0.9; %ADAM hyperparameters
 adapt_tau_2=0.99;
