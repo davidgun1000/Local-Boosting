@@ -30,7 +30,7 @@ group = data(:,2);
 n = length(data(:,1));
 x = [ones(n,1),data(:,3:end)]; %matrix of predictors
 
-nrComponent = 2; %number of components
+nrComponent = 20; %number of components
 num_chosen = 50; % number of latent variables improved in each boosting iteration. 
 adapt_tau_1 = 0.9; %ADAM hyperparameters
 adapt_tau_2 = 0.99;
@@ -58,7 +58,7 @@ mt_hat_mu{1,1} = 0;
 vt_hat_mu{1,1} = 0;
 
 
-max_iter = 10; %number of iterations
+max_iter = 5000; %number of iterations
 mix_Weights = 1;
 
 id_mean_update_store{1,1}=[];
@@ -67,7 +67,7 @@ adapt_grad_weight_mu = 0;
 adapt_grad_weight_T = 0;
 adapt_grad_weight_weight = 0;
 
-num_some = num_randeffect; %the number of random effects with complex prior distributions
+num_some = 50; %the number of random effects with complex prior distributions
 window = 100;
 for c=1:nrComponent
     c
@@ -560,7 +560,7 @@ for c=1:nrComponent
 
     end
     mix_Weights_old=mix_Weights;
-    mod_name=['mixCop_Local',num2str(c),'_','some_',num2str(num_chosen),'_reparam.mat'];
+    mod_name=['mixCop_Local',num2str(c),'_','some_',num2str(num_chosen),'_reparam_Z.mat'];
     save(mod_name,'mix_Weights','mix_Mu','mix_T','mix_T_das','LB_est','mix_Weights_old','id_mean_update_store','measure_latent','LB_smooth','mix_T_first','mix_T_second',...
         'cpu_time');
 
