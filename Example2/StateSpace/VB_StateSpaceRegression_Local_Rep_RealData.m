@@ -726,7 +726,7 @@ for c=1:nrComponent
        
     end
      mix_Weights_old=mix_Weights;
-     mod_name=['mixCop_Local',num2str(c),'_',num2str(num_some),'_statespace_sv_Z_regression_FF_RealData_Agri.mat'];
+     mod_name=['mixCop_Local',num2str(c),'_',num2str(num_some),'_statespace_sv_Z_regression_FF_RealData_Food.mat'];
     save(mod_name,'mix_Weights','mix_Mu','mix_T','mix_T_das','LB_est','mix_Weights_old','id_mean_update_store','measure_latent','LB_smooth','prior','cpu_time');
 
 end
