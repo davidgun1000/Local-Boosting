@@ -475,7 +475,7 @@ for c=1:nrComponent
     end
     
     mix_Weights_old=mix_Weights_actual;
-    mod_name=['mixCop_Global',num2str(c),'_',num2str(num_some),'_CV_mixT_VS.mat'];
+    mod_name=['mixCop_Global',num2str(c),'_',num2str(num_some),'_CV_mixT_Bimodal.mat'];
      save(mod_name,'mix_Weights','mix_Mu','mix_T','mix_T_das','LB_est','mix_Weights_old','measure_latent','LB_smooth','mix_T_first','mix_T_second','MSE_latent','cpu_time','prior');
 
     
