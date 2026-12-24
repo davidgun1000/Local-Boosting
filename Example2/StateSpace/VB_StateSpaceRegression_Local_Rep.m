@@ -26,11 +26,11 @@ prior.mu = 0;
 prior.s = 0.1;
 prior.a = 0.5;
 prior.b = 0.5;
-prior.sig2 = 1;
+prior.sig2 = 0.1;
 
 n = length(y);
 
-nrComponent = 2;
+nrComponent = 20;
 num_chosen = 50;
 adapt_tau_1 = 0.9;
 adapt_tau_2 = 0.99;
