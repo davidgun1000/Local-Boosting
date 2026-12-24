@@ -65,7 +65,7 @@ adapt_grad_weight_weight = 0;
 max_iter = 5000; %number of iterations
 mix_Weights = 1;
 mix_Weights_actual=1;
-num_some= 50; %the number of latent states with complex prior distributions
+num_some= num_states; %the number of latent states with complex prior distributions
 
 measure_latent = [];
 var_alpha = [];
