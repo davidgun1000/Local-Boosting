@@ -28,7 +28,7 @@ prior.sig2_beta = 1;
 prior.sig2_alpha = [0.01,0.01];
 prior.mu = [-2,2];
 prior.w_a = [0.5,0.5];
-prior.df = 3;
+prior.df = 1000;
 
 y = data(:,1); %response variable
 group = data(:,2);
