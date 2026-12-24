@@ -4,7 +4,7 @@
 %% Figure 2 in the main paper
 figure
 for i=1:20
-    load(['mixCop_Global',num2str(i),'_500_reparam_MixT_Bimodal.mat']);
+    load(['mixCop_Global',num2str(i),'_500_reparam_mixT_Bimodal.mat']);
     mean_collect(i,1) = mean(measure_latent);
 end
 subplot(1,3,1);plot(mean_collect,'LineWidth',3);xlabel({'number of components'},'FontSize',20);ylabel('$\widetilde{s}[K]$', 'Interpreter', 'latex', 'FontSize', 20);set(gca,'FontSize',20);title('mixT(i)','FontSize',20);
@@ -27,7 +27,7 @@ set(gca,'FontSize',20)
 %% Figure 3 of main paper
 nrSamples=100000;
 num_points_ks=1000;
-load('HMC_MixT_full1_Bimodal.mat');
+load('HMC_mixT_full1_Bimodal.mat');
 i=2;
 load(['mixCop_Global',num2str(i),'_500_reparam_mixT_Bimodal.mat']);
 for k = 1:length(mix_Mu)
@@ -150,7 +150,7 @@ legend({'HMC','MixGau','tcop','YJ-tcop','D-YJ-tcop'},'FontSize',20)
 %% Figure S2 of the online supplement
 nrSamples=100000;
 num_points_ks=1000;
-load('HMC_MixT_full1_Bimodal.mat');
+load('HMC_mixT_full1_Bimodal.mat');
 i=2;
 load(['mixCop_Global',num2str(i),'_500_reparam_mixT_Bimodal.mat']);
 for k = 1:length(mix_Mu)
@@ -378,7 +378,7 @@ box on;
 %% Figure S1 of the online supplement
 nrSamples=100000;
 num_points_ks=1000;
-load('HMC_MixT_full1_VS.mat');
+load('HMC_mixT_full1_VS.mat');
 i=5;
 load(['mixCop_Global',num2str(i),'_500_reparam_mixT_VS.mat']);
 for k = 1:length(mix_Mu)
@@ -834,19 +834,19 @@ legend({'HMC','MixGau','tcop','YJ-tcop','D-YJ-tcop'},'FontSize',20)
 
 %% Figure 5 of the main paper
 i=2;
-load(['mixCop_Global',num2str(i),'_50_reparam_MixT_Bimodal.mat']);
+load(['mixCop_Global',num2str(i),'_50_reparam_mixT_Bimodal.mat']);
 LB_Global_Bimodal = LB_est;
 
 i=2;
-load(['mixCop_Local',num2str(i),'_some_50_reparam_MixT_Bimodal.mat']);
+load(['mixCop_Local',num2str(i),'_some_50_reparam_mixT_Bimodal.mat']);
 LB_Local_Bimodal = LB_est;
 
 i=2;
-load(['mixCop_Global',num2str(i),'_50_reparam_MixT_VS.mat']);
+load(['mixCop_Global',num2str(i),'_50_reparam_mixT_VS.mat']);
 LB_Global_VS = LB_est;
 
 i=2;
-load(['mixCop_Local',num2str(i),'_some_50_reparam_MixT_VS.mat']);
+load(['mixCop_Local',num2str(i),'_some_50_reparam_mixT_VS.mat']);
 LB_Local_VS = LB_est;
 
 i=2;
@@ -876,7 +876,7 @@ legend({'Global','Local'},'FontSize',20)
 
 %% Figure 6 of the main paper
 figure
-load('mixCop_Local20_some_50_reparam_MixT_Bimodal.mat');
+load('mixCop_Local20_some_50_reparam_mixT_Bimodal.mat');
 for i=2:20
     id_mean_update_store{i,1}(:,2) = i;
 end
@@ -887,12 +887,12 @@ for i=2:20
 end
 
 for i=1:20
-    load(['mixCop_Local',num2str(i),'_some_50_reparam_MixT_Bimodal.mat']);
+    load(['mixCop_Local',num2str(i),'_some_50_reparam_mixT_Bimodal.mat']);
     mean_collect(i,1) = mean(measure_latent);
 end
 subplot(3,2,2);plot(mean_collect,'LineWidth',3);xlabel({'number of components'},'FontSize',20);ylabel('$\widetilde{s}[K]$', 'Interpreter', 'latex', 'FontSize', 20);set(gca,'FontSize',20);title('mixT(i)','FontSize',20);
 
-load('mixCop_Local20_some_50_reparam_MixT_VS.mat');
+load('mixCop_Local20_some_50_reparam_mixT_VS.mat');
 for i=2:20
     id_mean_update_store{i,1}(:,2) = i;
 end
@@ -902,7 +902,7 @@ for i=2:20
 end
 
 for i=1:20
-    load(['mixCop_Local',num2str(i),'_some_50_reparam_MixT_VS.mat']);
+    load(['mixCop_Local',num2str(i),'_some_50_reparam_mixT_VS.mat']);
     mean_collect(i,1) = mean(measure_latent);
 end
 subplot(3,2,4);plot(mean_collect,'LineWidth',3);xlabel({'number of components'},'FontSize',20);ylabel('$\widetilde{s}[K]$', 'Interpreter', 'latex', 'FontSize', 20);set(gca,'FontSize',20);title('mixT(ii)','FontSize',20);
@@ -926,13 +926,13 @@ subplot(3,2,6);plot(mean_collect,'LineWidth',3);xlabel({'number of components'},
 
 % figure
 % for i=1:20
-%     load(['mixCop_Local',num2str(i),'_some_500_reparam_MixT_Bimodal.mat']);
+%     load(['mixCop_Local',num2str(i),'_some_500_reparam_mixT_Bimodal.mat']);
 %     mean_collect(i,1) = mean(measure_latent);
 % end
 % subplot(1,3,1);plot(mean_collect,'LineWidth',3);xlabel({'number of components'},'FontSize',20);ylabel({'{s}[K]'},'FontSize',20);set(gca,'FontSize',20);title('mixT(i)','FontSize',20);
 % 
 % for i=1:50
-%     load(['mixCop_Local',num2str(i),'_some_500_reparam_MixT_VS.mat']);
+%     load(['mixCop_Local',num2str(i),'_some_500_reparam_mixT_VS.mat']);
 %     mean_collect(i,1) = mean(measure_latent);
 % end
 % subplot(1,3,2);plot(mean_collect,'LineWidth',3);xlabel({'number of components'},'FontSize',20);ylabel({'{s}[K]'},'FontSize',20);set(gca,'FontSize',20);title('mixT(ii)','FontSize',20);
@@ -955,7 +955,7 @@ subplot(3,2,6);plot(mean_collect,'LineWidth',3);xlabel({'number of components'},
 nrSamples=100000;
 num_points_ks=1000;
 i=2;
-load(['mixCop_Local',num2str(i),'_some_50_reparam_MixT_Bimodal.mat']);
+load(['mixCop_Local',num2str(i),'_some_50_reparam_mixT_Bimodal.mat']);
 for k = 1:length(mix_Mu)
     mix_Precs{k,1} = mix_T{k,1}*mix_T{k,1}';
 end
@@ -1030,7 +1030,7 @@ axis([-4 4 0 Inf])
 nrSamples=100000;
 num_points_ks=1000;
 i=4;
-load(['mixCop_Local',num2str(i),'_some_50_reparam_MixT_VS.mat']);
+load(['mixCop_Local',num2str(i),'_some_50_reparam_mixT_VS.mat']);
 for k = 1:length(mix_Mu)
     mix_Precs{k,1} = mix_T{k,1}*mix_T{k,1}';
 end
@@ -1354,19 +1354,19 @@ axis([-20 20 -10 Inf])
 
 %% Figure 1 of the main paper
 i=2;
-load(['mixCop_Global',num2str(i),'_500_reparam_MixT_Bimodal.mat']);
+load(['mixCop_Global',num2str(i),'_500_reparam_mixT_Bimodal.mat']);
 LB_Global_Bimodal = LB_est;
 
 i=2;
-load(['mixCop_Global',num2str(i),'_500_CV_MixT_Bimodal.mat']);
+load(['mixCop_Global',num2str(i),'_500_CV_mixT_Bimodal.mat']);
 LB_CV_Bimodal = LB_est;
 
 i=2;
-load(['mixCop_Global',num2str(i),'_500_reparam_MixT_VS.mat']);
+load(['mixCop_Global',num2str(i),'_500_reparam_mixT_VS.mat']);
 LB_Global_VS = LB_est;
 
 i=2;
-load(['mixCop_Global',num2str(i),'_500_CV_MixT_VS.mat']);
+load(['mixCop_Global',num2str(i),'_500_CV_mixT_VS.mat']);
 LB_CV_VS = LB_est;
 
 i=2;
@@ -1397,7 +1397,7 @@ legend({'CV','Reparam.'},'FontSize',20);
 %% Figure S6 of the online supplement
 
 i=20;
-load(['mixCop_Global',num2str(i),'_500_reparam_MixT_Bimodal.mat']);
+load(['mixCop_Global',num2str(i),'_500_reparam_mixT_Bimodal.mat']);
 t = (1:1:20)';
 subplot(1,3,1);plot(t,cpu_time/60,'LineWidth',2);
 set(gca,'FontSize',20);
@@ -1407,7 +1407,7 @@ title({'MixT(i)'},'FontSize',20);
 axis([0 20 8 18])
 
 i=20;
-load(['mixCop_Global',num2str(i),'_500_reparam_MixT_VS.mat']);
+load(['mixCop_Global',num2str(i),'_500_reparam_mixT_VS.mat']);
 subplot(1,3,2);plot(t,cpu_time/60,'LineWidth',2);
 set(gca,'FontSize',20);
 xlabel('number of components','FontSize',20);
