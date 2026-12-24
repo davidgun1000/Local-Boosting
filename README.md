@@ -13,10 +13,10 @@ The code approximates a posterior distribution with a mixture of Gaussians, addi
 
 ## Requirements
 
-- **MATLAB R2020b**, the version loaded by our cluster job scripts (`job1_GADI.txt`)
+- at least **MATLAB R2020b**
 - **Statistics and Machine Learning Toolbox**
-- **Parallel Computing Toolbox**, for the boosting scripts. Some of them start 10 workers with `parpool(10)`, so change this to suit your machine.
-- **Optimization Toolbox**, only for the copula comparison
+- **Parallel Computing Toolbox**: change this to suit your machine.
+- **Optimization Toolbox**
 
 ## Folders
 
@@ -53,7 +53,6 @@ edit plotting.m                           % run one section at a time (Ctrl+Ente
 A comment at the start of each section names the figure it makes.
 
 - Add only the `Derivatives` folder shown above. `functions/SL2022` and `functions/SLN2020` contain different functions with the same names.
-- On Linux, file names are case-sensitive. Change `MixT` to `mixT` in the `load` commands of `Example1/Results/plotting.m`.
 
 ## Rerunning the methods
 
@@ -156,8 +155,7 @@ The Example 1 version is set up for the two mixture priors. For the Z prior, cha
 
 ## Licence and credits
 
-This repository is released under the GNU General Public License v3.0 (see `LICENSE`). It includes functions by other authors: `logdet.m` (Dahua Lin), `ssvkernel.m` (Hideaki Shimazaki), and copula code adapted from the two Smith et al. papers below.
-
+This repository is released under the GNU General Public License v3.0 (see `LICENSE`). 
 ## References
 
 - Hoffman, M. D. and Gelman, A. (2014). The No-U-Turn sampler: adaptively setting path lengths in Hamiltonian Monte Carlo. *Journal of Machine Learning Research*, 15(1), 1593–1623.
