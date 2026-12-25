@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this release and the paper."
+title: "MATLAB code for 'Fast variational boosting for latent variable models'"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Gunawan
+    given-names: David
+  - family-names: Nott
+    given-names: David J.
+  - family-names: Kohn
+    given-names: Robert
+repository-code: "https://github.com/davidgun1000/Local-Boosting"
+url: "https://arxiv.org/abs/2502.19839"
